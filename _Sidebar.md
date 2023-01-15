@@ -6,7 +6,7 @@
 - React
 
 ## Convention & Rules
-- [Commit](https://github.com/Interview-reviews/Interview-reviews-FE/wiki/Commit-Convention)
+- [Commit](https://github.com/Interview-reviews/Interview-reviews-FE/wiki/Commit)
 - [Issue](https://github.com/Interview-reviews/Interview-reviews-FE/wiki/Issue)
 - PR
 - Branch
