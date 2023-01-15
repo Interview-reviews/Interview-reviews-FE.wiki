@@ -12,7 +12,7 @@
 - perf: 파일을 삭제하는 작업만 수행한 경우
 ```
 
-### 커밋 템플릿
+## 커밋 템플릿
 ```
 <type>(<scope>): <short summary>
 <BLANK LINE>
@@ -21,7 +21,7 @@
 <footer>
 ```
 
-### 템플릿 설명
+## 템플릿 설명
 ```
 - type: commit의 의도를 작성합니다.  
 - scope: 변경된 부분의 이름 및 정보를 명시합니다.  
@@ -39,7 +39,7 @@
 - 해결된 이슈가 여러 개인 경우: `Closes #123, #245, #992`와 같이 작성합니다.
 ```
 
-#### 예시
+## 예시
 ```
 fix($compile): couple of unit tests for IE9
 
