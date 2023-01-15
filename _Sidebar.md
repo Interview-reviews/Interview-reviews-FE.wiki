@@ -1,8 +1,6 @@
 # Intervew Reviews
-
-## What is Interview Reviews?
-
-## Goal
+- What is Interview Reviews?
+- Goal
 
 ## Stack
 - React
