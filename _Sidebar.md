@@ -7,6 +7,6 @@
 
 ## Convention & Rules
 - [Commit](https://github.com/Interview-reviews/Interview-reviews-FE/wiki/Commit-Convention)
-- Issue
+- [Issue]((https://github.com/Interview-reviews/Interview-reviews-FE/wiki/Issue)
 - PR
 - Branch
