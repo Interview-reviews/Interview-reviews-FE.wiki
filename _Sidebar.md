@@ -12,7 +12,7 @@
 
 ## Convention & Rules
 
-- Commit
+- [Commit](https://github.com/Interview-reviews/Interview-reviews-FE/wiki/Commit-Convention)
 - Issue
 - PR
 - Branch
