@@ -9,7 +9,7 @@
 - [Commit](https://github.com/Interview-reviews/Interview-reviews-FE/wiki/Commit)
 - [Issue](https://github.com/Interview-reviews/Interview-reviews-FE/wiki/Issue)
 - PR
-- Branch
+- [Branch](https://github.com/Interview-reviews/Interview-reviews-FE/wiki/Branch)
 
 ## 회의
 
