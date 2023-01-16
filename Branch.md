@@ -2,5 +2,5 @@
 
 ```
 타입/이슈번호/이슈이름
-feat/#8/market-detail-layout
+feat/#111/market-detail-layout
 ```
