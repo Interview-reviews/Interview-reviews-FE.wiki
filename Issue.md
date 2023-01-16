@@ -1,8 +1,8 @@
 ## 이슈 컨벤션
 
 ```
-[type] 이슈이름
-[feat] market detail layout
+[type] 이슈 번호 이슈이름
+[feat] #111 market detail layout
 ```
 
 ## 이슈 템플릿 (기능)
