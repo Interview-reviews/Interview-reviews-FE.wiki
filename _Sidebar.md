@@ -4,6 +4,7 @@
 
 ## Stack
 - React
+- Emotion
 
 ## Convention & Rules
 - [Commit](https://github.com/Interview-reviews/Interview-reviews-FE/wiki/Commit)
